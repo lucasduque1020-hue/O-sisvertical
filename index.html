@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oásis Vertical</title>
+
+<meta name="description" content="Especialistas em jardins verticais em Caruaru. Transforme seu espaço com natureza, beleza e sustentabilidade.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+html { scroll-behavior: smooth; }
+
+/* 🌿 FUNDO NATURAL VISÍVEL */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: 
+        linear-gradient(rgba(255,255,255,0.6), rgba(255,255,255,0.6)),
+        url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* MENU */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(6px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    z-index: 1000;
+}
+
+nav div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav a {
+    color: #1b5e20;
+    margin: 5px 10px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* HEADER */
+header {
+    background: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+header div {
+    background: rgba(0,0,0,0.5);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+/* BOTÃO */
+.btn {
+    background:#2e7d32;
+    color:white;
+    padding:12px 25px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.85);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(4px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+/* GALERIA */
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    padding: 15px;
+    border-radius: 50%;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ANIMAÇÃO */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <b>Oásis Vertical</b>
+    <div>
+        <a href="#sobre">Sobre</a>
+        <a href="#valores">Propósito</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#contato">Contato</a>
+    </div>
+</nav>
+
+<header>
+    <div>
+        <h1>Oásis Vertical</h1>
+        <p>Seu refúgio verde na cidade 🌿</p>
+        <a href="https://wa.me/55993862425" class="btn">Solicitar orçamento</a>
+    </div>
+</header>
+
+<section id="sobre" class="reveal">
+    <h2>🌿 Quem Somos</h2>
+    <p>
+        Na <b>Oásis Vertical</b>, transformamos espaços urbanos em verdadeiros refúgios naturais.
+        Criamos jardins verticais e suspensos que unem beleza, conforto e sustentabilidade.
+    </p>
+</section>
+
+<section id="valores">
+    <h2 class="reveal">✨ Nosso Propósito</h2>
+    <div class="cards">
+        <div class="card reveal">
+            <h3>🌱 Missão</h3>
+            <p>Levar a natureza para dentro dos ambientes urbanos.</p>
+        </div>
+
+        <div class="card reveal">
+            <h3>🚀 Visão</h3>
+            <p>Ser referência nacional em soluções verdes até 2030.</p>
+        </div>
+
+        <div class="card reveal">
+            <h3>💚 Valores</h3>
+            <p>Sustentabilidade, inovação e compromisso com o cliente.</p>
+        </div>
+    </div>
+</section>
+
+<section id="servicos" class="reveal">
+    <h2>✨ Nossos Serviços</h2>
+    <div class="cards">
+        <div class="card">🌿 Jardins verticais personalizados</div>
+        <div class="card">🌱 Jardins suspensos modernos</div>
+        <div class="card">🛠️ Manutenção especializada</div>
+        <div class="card">📐 Consultoria profissional</div>
+    </div>
+</section>
+
+<section id="produtos" class="reveal">
+    <h2>🛍️ Nossos Produtos</h2>
+    <div class="cards">
+        <div class="card">🧱 Painéis verdes prontos</div>
+        <div class="card">📦 Kits de jardim vertical</div>
+        <div class="card">🌿 Plantas ornamentais</div>
+    </div>
+</section>
+
+<section class="reveal">
+    <h2>Galeria</h2>
+    <div class="gallery">
+        <img src="https://portal.loft.com.br/wp-content/uploads/2022/10/jardim-suspenso-vasos-colmeia-varanda-Projeto-Erica-Salgueiro-Credito-Renato-Navarro-768x1024.jpg">
+        <img src="https://www.svetlana.com.br/wp-content/uploads/2022/05/279574430_682298383046054_21365731117609381_n-2.jpg">
+    </div>
+</section>
+
+<section id="contato" class="reveal">
+    <h2>Contato</h2>
+    <p>Email: contato@oasisvertical.com</p>
+    <p>Instagram: @oasisvertical</p>
+    <p>WhatsApp: (55) 99386-2425</p>
+</section>
+
+<footer>
+    <p>© 2026 Oásis Vertical</p>
+</footer>
+
+<a href="https://wa.me/55993862425" class="whatsapp">💬</a>
+
+<script>
+function revealOnScroll() {
+    document.querySelectorAll('.reveal').forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+            el.classList.add('active');
+        }
+    });
+}
+window.addEventListener('scroll', revealOnScroll);
+</script>
+
+</body>
+</html>
